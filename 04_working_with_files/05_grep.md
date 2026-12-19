@@ -7,7 +7,7 @@
 Search for a word in a file:
 
 ```bash
-grep "error" file.txt #So the output is simply those matching lines
+grep "error" file.txt 
 ```
 
 ## 2. Case-Insensitive Search
