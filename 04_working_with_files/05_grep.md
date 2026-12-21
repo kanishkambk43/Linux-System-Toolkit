@@ -67,7 +67,7 @@ ps aux | grep nginx
 | `grep -n` | Show line numbers |
 | `grep -r` | Search recursively |
 | `grep -v` | Show non-matching lines |
-| `grep -c` | Count matching lines |
+| `grep -c` | Count matching lines 
 
 ## Example
 
